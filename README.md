@@ -20,7 +20,7 @@
 </p>
 </div>
 <div align="center">
-
+<br>
 <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" />
 <img src="https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE" />
 <img src="https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white" />
@@ -39,6 +39,7 @@
 <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
 <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
 <br>
+  <br>
 <p align="center">
   <a href="https://github.com/alicessena?tab=repositories">
     <img
@@ -88,13 +89,6 @@
 **Analista de segurança da Informação (2025)** \
 [**Room8Group**](https://www.room8group.com/) • Meio-período \
 `ISO 27001`, `LGPD`, `Gestão de Vulnerabilidades`. `Pentest`, `Firewall`\
-<br/> 
-
-[<img align="left" height="64px" width="64px" alt="Warpnet" src="https://storage.googleapis.com/octa-static-tenants/o185647-492/chat/2024-06-04/fp6W8jbwIfEN1d1-trv3V.jpg"/>](https://www.room8group.com/)
-
-**Monitora de Desenvolvimento Full-Stack (2024 - Atual)** \
-[**Rede Cidadã**](https://www.redecidada.org.br/) • Meio-período \
-`React.js`, `JavaScript`, `Styled-Components`. `Node.js`, `JSON`\
 <br/> 
 
 ## Reconhecimentos e Prêmios
